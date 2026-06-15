@@ -1,1 +1,2 @@
 - 2026-06-05: Update reader accessibility
+- 2026-06-15: Update reader accessibility
